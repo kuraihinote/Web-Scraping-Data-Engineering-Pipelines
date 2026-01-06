@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dynamic Products</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(180px, 1fr)); gap: 1rem; }
+    .product { border: 1px solid #888; padding: 1rem; border-radius: 6px; background: #f8f8f8; }
+    .price { font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Dynamic Product List</h1>
+  <div id="products" class="grid"></div>
+
+  <script>
+    const items = [
+      { id: 'dyn-101', name: 'Smart Watch', category: 'Electronics', price: 199.0, rating: 4.6 },
+      { id: 'dyn-102', name: 'Ceramic Planter', category: 'Home', price: 29.5, rating: 4.1 },
+      { id: 'dyn-103', name: 'Yoga Mat', category: 'Fitness', price: 35.0, rating: 4.3 },
+      { id: 'dyn-104', name: 'Bluetooth Speaker', category: 'Audio', price: 59.9, rating: 4.5 }
+    ];
+
+    const container = document.getElementById('products');
+    items.forEach(item => {
+      const card = document.createElement('div');
+      card.className = 'product';
+      card.setAttribute('data-id', item.id);
+
+      card.innerHTML = `
+        <h2 class="name">${item.name}</h2>
+        <div class="category">${item.category}</div>
+        <div class="price" data-price="${item.price}">$${item.price.toFixed(2)}</div>
+        <div class="rating" data-rating="${item.rating}">${item.rating}</div>
+        <a class="link" href="https://example.com/product/${item.id}">View</a>
+      `;
+
+      container.appendChild(card);
+    });
+  </script>
+</body>
+</html>

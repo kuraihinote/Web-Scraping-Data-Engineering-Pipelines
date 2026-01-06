@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "web-pipeline"
+version = "0.1.0"
+description = "Web scraping and data engineering pipelines"
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "MIT"}
+dependencies = [
+  "requests>=2.31.0",
+  "beautifulsoup4>=4.12.2",
+  "lxml>=4.9.3",
+  "selenium>=4.11.2",
+  "webdriver-manager>=4.0.1",
+  "pandas>=2.0.3",
+  "numpy>=1.25.2",
+  "PyYAML>=6.0.1"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sample Products</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(200px, 1fr)); gap: 1rem; }
+    .product { border: 1px solid #ccc; padding: 1rem; border-radius: 6px; }
+    .price { font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Static Product List</h1>
+  <div class="grid">
+    <div class="product" data-id="static-001">
+      <h2 class="name">Oak Coffee Table</h2>
+      <div class="category">Furniture</div>
+      <div class="price" data-price="149.99">$149.99</div>
+      <div class="rating" data-rating="4.4">4.4</div>
+      <a class="link" href="https://example.com/product/static-001">View</a>
+    </div>
+    <div class="product" data-id="static-002">
+      <h2 class="name">Noise Cancelling Headphones</h2>
+      <div class="category">Electronics</div>
+      <div class="price" data-price="89.5">$89.50</div>
+      <div class="rating" data-rating="4.7">4.7</div>
+      <a class="link" href="https://example.com/product/static-002">View</a>
+    </div>
+    <div class="product" data-id="static-003">
+      <h2 class="name">Trail Running Shoes</h2>
+      <div class="category">Sportswear</div>
+      <div class="price" data-price="120.0">$120.00</div>
+      <div class="rating" data-rating="4.2">4.2</div>
+      <a class="link" href="https://example.com/product/static-003">View</a>
+    </div>
+    <div class="product" data-id="static-004">
+      <h2 class="name">Stainless Water Bottle</h2>
+      <div class="category">Outdoors</div>
+      <div class="price" data-price="24.99">$24.99</div>
+      <div class="rating" data-rating="4.0">4.0</div>
+      <a class="link" href="https://example.com/product/static-004">View</a>
+    </div>
+  </div>
+</body>
+</html>
